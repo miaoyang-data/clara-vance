@@ -1,0 +1,8 @@
+name: deterministic-guardrail-auditor
+version: 1.0.0
+description: Deterministic pre-execution spend, PII, AML, and multi-state regulatory guardrail engine.
+connectors: []
+runtime:
+  entrypoint: scripts/guardrail_audit.py
+  language: python
+  network_access: none

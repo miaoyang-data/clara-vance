@@ -1,0 +1,7 @@
+{
+  "slug": "clara-vance",
+  "display_name": "Clara Vance",
+  "deploy_defaults": {
+    "script_publisher_grants": []
+  }
+}
